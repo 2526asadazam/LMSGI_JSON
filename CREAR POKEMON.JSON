@@ -1,0 +1,78 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "nom": "Bulbasaur",
+      "tipus": ["Planta", "Verí"],
+      "pes": {
+        "valor": 6.9,
+        "unitat": "kg"
+      },
+      "altura": {
+        "valor": 0.7,
+        "unitat": "m"
+      },
+      "estadistiques": {
+        "velocitat": 3,
+        "fortalesa": 3,
+        "precisio": 4,
+        "resistencia": 4
+      },
+      "moviments": [
+        {
+          "nom": "Fuet Cepa",
+          "descripcio": "Ataca l’enemic amb fuets fets de plantes.",
+          "potencia": 45,
+          "contacte": true
+        },
+        {
+          "nom": "Llança Fulles",
+          "descripcio": "Llença fulles afilades contra l’enemic.",
+          "potencia": 55,
+          "contacte": false
+        }
+      ],
+      "imatge": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/001.png",
+      "evolucions": [
+        {
+          "id_pokemon": 2,
+          "nivell": 16
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "Charmander",
+      "tipus": ["Foc"],
+      "pes": {
+        "valor": 8.5,
+        "unitat": "kg"
+      },
+      "altura": {
+        "valor": 0.6,
+        "unitat": "m"
+      },
+      "estadistiques": {
+        "velocitat": 4,
+        "fortalesa": 3,
+        "precisio": 3,
+        "resistencia": 2
+      },
+      "moviments": [
+        {
+          "nom": "Garra",
+          "descripcio": "Ataca l’enemic amb urpes afilades.",
+          "potencia": 40,
+          "contacte": true
+        }
+      ],
+      "imatge": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/004.png",
+      "evolucions": [
+        {
+          "id_pokemon": 5,
+          "nivell": 16
+        }
+      ]
+    }
+  ]
+}

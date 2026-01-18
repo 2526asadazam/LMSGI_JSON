@@ -1,0 +1,35 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "nom": "Bulbasaur",
+      "nom_japo": "Fushigidane",
+      "tipus": ["Planta", "Verí"],
+      "descripcio": "Un Pokémon de tipus Planta/Verí introduït a la primera generació.",
+      "caracteristiques": {
+        "altura_m": 0.7,
+        "pes_kg": 6.9,
+        "color": "Verd",
+        "forma": "Quadrúpede",
+        "grups_ou": ["Monstre", "Planta"],
+        "sexe": {
+          "mascle_percent": 87.5,
+          "femella_percent": 12.5
+        }
+      },
+      "habilitats": {
+        "principal": "Espesura",
+        "oculta": "Clorofil·la"
+      },
+      "estadistiques": {
+        "velocitat": 3,
+        "forca": 3,
+        "precisio": 4,
+        "resistencia": 4,
+        "salt": 3,
+        "total": 17,
+        "mitjana": 3.4
+      }
+    }
+  ]
+}

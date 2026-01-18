@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE botiga_barca SYSTEM "BOTIGA.DTD">
+
+<botiga_barca>
+
+    <producte id="BAR-001" seccio="Equipacions">
+        <dades_generals>
+            <nom>Samarreta Primera Equipació 2024/25</nom>
+            <descripcio>Samarreta oficial blaugrana amb tecnologia transpirable i escut brodat.</descripcio>
+        </dades_generals>
+        <venda>
+            <preu divisa="EUR">99.99</preu>
+            <disponibilitat estoc="si">En estoc</disponibilitat>
+        </venda>
+        <recursos>
+            <url_imatge>https://store.fcbarcelona.com/producte001.jpg</url_imatge>
+        </recursos>
+    </producte>
+
+    <producte id="BAR-002" seccio="Entrenament">
+        <dades_generals>
+            <nom>Pilota de Futbol Barça Strike</nom>
+            <descripcio>Pilota de mida oficial amb disseny d'alta visibilitat i els colors del club.</descripcio>
+        </dades_generals>
+        <venda>
+            <preu divisa="EUR">25.00</preu>
+            <disponibilitat estoc="no">Esgotat</disponibilitat>
+        </venda>
+        <recursos>
+            <url_imatge>https://store.fcbarcelona.com/pilota002.jpg</url_imatge>
+        </recursos>
+    </producte>
+
+</botiga_barca>

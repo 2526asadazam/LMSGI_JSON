@@ -1,0 +1,15 @@
+<!ELEMENT botiga_barca (producte*)>
+<!ELEMENT producte (dades_generals, venda, recursos)>
+<!ATTLIST producte 
+          id ID #REQUIRED
+          seccio CDATA #REQUIRED>
+<!ELEMENT dades_generals (nom, descripcio)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT descripcio (#PCDATA)>
+<!ELEMENT venda (preu, disponibilitat)>
+<!ELEMENT preu (#PCDATA)>
+<!ATTLIST preu divisa CDATA #FIXED "EUR">
+<!ELEMENT disponibilitat (#PCDATA)>
+<!ATTLIST disponibilitat estoc (si|no) #REQUIRED>
+<!ELEMENT recursos (url_imatge)>
+<!ELEMENT url_imatge (#PCDATA)>
